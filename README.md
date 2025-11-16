@@ -7,7 +7,7 @@
 
 <p align="left"> <a href="https://twitter.com/carreymayodi" target="blank"><img src="https://img.shields.io/twitter/follow/carreymayodi?logo=twitter&style=for-the-badge" alt="carreymayodi" /></a> </p>
 
-- 🌱 I’m currently learning **React**
+- 🌱 I’m currently learning **React Native**
 
 - 👯 I’m looking to collaborate on **web projects**
 
