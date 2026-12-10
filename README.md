@@ -13,8 +13,6 @@
 
 - 📫 How to reach me **bryanmayodi@gmail.com**
 
-- ⚡ Fun fact **Im 5'7**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/carreymayodi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="carreymayodi" height="30" width="40" /></a>
